@@ -1,0 +1,32 @@
+{
+  "configuration": {
+    "seed": 20261228,
+    "n_train": 24,
+    "n_cal": 12,
+    "n_test": 12,
+    "sessions": 2,
+    "seconds": 240,
+    "fs": 1.0,
+    "alpha": 0.1,
+    "cerebral_weight": 0.78
+  },
+  "n_frames": 23040,
+  "n_test_subjects": 12,
+  "n_test_frames": 5760,
+  "acceptance": 0.9527777777777777,
+  "conformal_q": 13.04864756667015,
+  "frame_coverage": 1.0,
+  "subject_simultaneous_coverage": 1.0,
+  "mean_width": 0.6305584685322756,
+  "subjects": 12,
+  "hybrid_rmse_bootstrap_ci": [
+    0.06590174466545187,
+    0.0790382672927777
+  ],
+  "subject_mean_agreement": {
+    "bias": -0.008646759839241661,
+    "loa_low": -0.05809911127521502,
+    "loa_high": 0.0408055915967317
+  },
+  "created_with": "Python; fully synthetic research benchmark"
+}
